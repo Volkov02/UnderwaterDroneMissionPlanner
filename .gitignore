@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# IDE / editors
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# PyInstaller
+*.spec
+
+# Logs / temp
+*.log
+*.tmp
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Project-specific: personal notes and user missions
+Минусы планировщика.txt
+Новая миссия_rover.json
+missions/
